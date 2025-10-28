@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+header {
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav {
+    width: 60%;
+}
+
+ul {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+li {
+    list-style: none;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 20px;
+    transition: .5s;
+    font-family: "Kdam Thmor Pro", sans-serif;
+}
+
+li:hover {
+    color: #d21617;
+}
+
+#logo {
+    width: 80px;
+    height: auto;
+}
+
+#cards-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.cards-content {
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    row-gap: 20px;
+    column-gap: 30px;
+}
+
+.card {
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    background-position: 50% 50%;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .1s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 20px 10px;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+
+
+.banner-1 {
+    background-image: url('https://i.pinimg.com/1200x/c3/90/04/c390047eaf57ace6fe98e9c6a13c532a.jpg');
+}
+
+.banner-2 {
+    background-image: url('https://i.pinimg.com/1200x/ec/ec/93/ecec93571ca9d7bae89a02ead4a8fac6.jpg');
+}
+
+.banner-3 {
+    background-image: url('https://i.pinimg.com/1200x/e6/6a/f3/e66af3bd9e8ad7aaf353f0447765e073.jpg');
+}
+
+.banner-4 {
+    background-image: url('https://i.pinimg.com/1200x/c4/e4/11/c4e411ef30a9848da6e9591de0a36b7e.jpg');
+}
+
+.banner-5 {
+    background-image: url('https://i.pinimg.com/736x/d0/ab/e0/d0abe00043a1cd24cdc5295873af6be1.jpg');
+}
+
+.banner-6 {
+    background-image: url('https://i.pinimg.com/736x/48/e7/88/48e7885f38380936dc8a4749c3030243.jpg');
+}
+
+.banner-7 {
+    background-image: url('https://i.pinimg.com/736x/a3/f9/af/a3f9af0d2f3ff4b262efeb03786519bb.jpg');
+}
+
+.banner-8 {
+    background-image: url('https://i.pinimg.com/736x/07/54/bc/0754bc4b648cee590270b65d4a9a5196.jpg');
+}
+
+.banner-9 {
+    background-image: url('https://i.pinimg.com/736x/85/70/b3/8570b3991ce6ce13de8f19f9e447c781.jpg');
+}
+
+.banner-10 {
+    background-image: url('https://i.pinimg.com/1200x/5a/f6/59/5af659a2ef9499ed623d3bcd5250d7a6.jpg');
+}
+
+.banner-11 {
+    background-image: url('https://i.pinimg.com/1200x/67/ca/2f/67ca2ffdf2abc2e7ed4618ef8d93f74e.jpg');
+}
+
+.banner-12 {
+    background-image: url('https://i.pinimg.com/1200x/1e/2c/39/1e2c39dfb5f078a06332a99ea13cb811.jpg');
+}
+
+.banner-13 {
+    background-image: url('https://i.pinimg.com/1200x/34/01/d8/3401d8fe79c5b2773d471a2bdf56f58f.jpg');
+}
+
+.banner-14 {
+    background-image: url('https://i.pinimg.com/736x/79/7a/f2/797af289cd3dbedb9f95a151b849d6f1.jpg');
+}
+
+.banner-15 {
+    background-image: url('https://i.pinimg.com/1200x/aa/6a/1a/aa6a1abd8c7b56dcd9fd082515280488.jpg');
+}
+
+footer {
+    height: 300px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+span {
+    color: #fff;
+    font-family: "Kdam Thmor Pro", sans-serif;
+}
+
+.footer-navigation {
+    display: none;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media(max-width: 1080px) {
+.cards-content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 768px){
+    .footer-navigation {
+        display: block;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .cards-content {
+        grid-template-columns: repeat(2,1fr);
+        margin-top: 80px;
+        width: 90%;
+        row-gap: 15px;
+        column-gap: 20px;
+    }
+
+    
+}
+
+@media(max-width: 500px){
+    .cards-content{
+        width: 90%;
+        grid-template-columns: 1fr;
+    } 
+
+    span {
+        font-size: 14px;
+    }
+
+    li {
+        font-size: 16px;
+    }
+}

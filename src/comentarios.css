@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+header {
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav {
+    width: 60%;
+}
+
+ul {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+li {
+    list-style: none;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 20px;
+    transition: .5s;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+li:hover {
+    color: #d21617;
+}
+
+#logo {
+    width: 80px;
+    height: auto;
+}
+
+#comments-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.comments-content {
+    width: 55%;
+    justify-content: space-around;
+}
+
+.avaliacao {
+    color: #fff;
+    border: 2px solid #fff;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.user {
+    margin: 5px;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    font-size: 13px;
+}
+
+.nota {
+    margin-bottom: 10px;
+    color: #fff;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.nota:hover {
+    color: #d21617;
+}
+
+.text {
+    margin: 0 10px 20px 15px;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    font-size: 13px;
+}
+
+footer {
+    height: 300px;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+span {
+    color: #fff;
+    font-family: "Kdam Thmor Pro", sans-serif;
+}
+
+.footer-navigation {
+    display: none;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media(max-width: 1080px){
+    .comments-content {
+        width: 80%;
+    }
+
+    .avaliacao {
+        margin-bottom: 8px;
+    }
+}
+
+@media(max-width: 768px){
+    .footer-navigation {
+        display: block;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .comments-content {
+        width: 95%;
+    }
+
+    .user {
+        font-size: 12px;
+    }
+
+    .text {
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 480px){
+    .comments-content {
+        width: 90%;
+    }
+
+    span {
+        font-size: 14px;
+    }
+
+    li {
+        font-size: 16px;
+    }
+}
